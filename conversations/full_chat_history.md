@@ -88,6 +88,7 @@ Every part capped at **≤ 240 mm** to stay within the A1 build volume with edge
 2. Open FreeCAD → Sketcher Workbench → New Sketch (XY plane for chassis base).
 3. Use "Insert Image" to load the blueprint.
 4. **Calibrate scale:** Draw a reference line over a known dimension (e.g., M4 screw hole pitch of 42 mm) and scale the image until it matches.
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/5783d8b5-a856-4793-8732-86f276b82fd1" />
 
 ### Module 2: Main Chassis Backbone
 
@@ -96,6 +97,7 @@ Every part capped at **≤ 240 mm** to stay within the A1 build volume with edge
 | Motor Mount Pattern (A) | 4× M5 through-holes on 70 mm BCD |
 | Raspberry Pi Zero W Mount (B) | 58 mm × 23 mm hole pattern (M2.5) |
 | M4 Nut Boss (C) | Press-fit M4 hex nut cavity |
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/d5fa69bd-a729-4c2a-adc4-ba0e9cfefe4b" />
 
 ### Module 5: Rear Section & Battery Bay
 
@@ -104,14 +106,17 @@ Every part capped at **≤ 240 mm** to stay within the A1 build volume with edge
 | OP4060 Battery Cavity (D) | 135 mm W × 72 mm H |
 | Main M6 Assembly Axis (E) | Primary bolt locking Rear Section to Backbone |
 | RTK Fin Anchor (F) | 3-hole M3 pattern at 15 mm pitch |
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/cd0341b6-039e-468e-b4af-aca1f992549f" />
 
 ### Module 6: Drive Wheel Hub
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/f5e74010-d4d4-4c4c-b8b2-7e29598dbcd6" />
 
 - Spline Pitch Diameter: **22 mm**
 - Number of Teeth: **18**
 - Acts as adapter between OEM Ryobi drive wheels and a NEMA 17 gear motor.
 
 ---
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/140cda34-8391-4b4b-b191-06cd695478ea" />
 
 ## 5. Blueprint Sheet 2 — Aesthetic Shell & Interface
 
@@ -514,62 +519,3 @@ BARE CHASSIS (NO SHELL): FRONT WHEEL ATTACHMENT — SIDE VIEW
 
 ---
 
-## 14. Repository Setup — GitHub Migration
-
-**User:** I need to save this conversation and migrate it to a repository. Can you give me the full detail to set up the repository on GitHub?
-
-### Repository Structure
-
-```
-RY-ROBO-CHASSIS/
-├── README.md                        # Full project overview, specs, and parts list
-├── docs/
-│   ├── 02A-1_Front_Frame.md
-│   ├── 02A-2_Motor_Deck.md
-│   ├── 02B-1_Pi_Bay.md
-│   └── 02B-2_Battery_Tray.md
-├── cad/                             # FreeCAD source files (.FCStd)
-├── conversations/                   # Chat session logs
-└── scripts/                         # Setup and utility scripts
-```
-
-### Automated Setup Script (Bash)
-
-```bash
-#!/bin/bash
-set -e
-
-REPO_NAME="RY-ROBO-CHASSIS"
-echo "Creating repository structure for $REPO_NAME..."
-mkdir -p "$REPO_NAME/docs"
-mkdir -p "$REPO_NAME/cad"
-mkdir -p "$REPO_NAME/scripts"
-mkdir -p "$REPO_NAME/conversations"
-
-cd "$REPO_NAME"
-git init
-git add .
-git commit -m "Initial commit: RY-ROBO complete chassis specs, BOM, and assembly documentation"
-echo "Repository initialized successfully locally!"
-```
-
-### Push to GitHub
-
-```bash
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/RY-ROBO-CHASSIS.git
-git branch -M main
-git push -u origin main
-```
-
-### Save This Conversation
-
-```bash
-# Add conversation log
-git add conversations/
-git commit -m "Add full chat history and session log for chassis and front frame design"
-git push origin main
-```
-
----
-
-*End of conversation log.*
