@@ -27,20 +27,19 @@
 
 ## 1. Initial Concept
 
-**User:**
+**Planninh:**
 
-> Let's design something. I want to take an old lawn mower, a **RY401011VNM**, take parts like the motor, power system and battery, and 3D print a body to convert it into a **Robotic Mower** using a **Pi Zero** with sensors, to:
->
-> 1. Find its location, scan its environment then cut the grass.
-> 2. Determine if it needs a charge — if it does, drive itself to the home base and sit on the charging plate.
->
-> It can use all the parts from the current lawn mower including the battery.
+Let's design something. I want to take an old lawn mower, a **RY401011VNM**, take parts like the motor, power system and battery, and 3D print a body to convert it into a **Robotic Mower** using a **Pi Zero** with sensors, to:
+
+- **1.** Find its location, scan its environment then cut the grass.
+- **2.** Determine if it needs a charge — if it does, drive itself to the home base and sit on the charging plate.
+- **3.** It can use all the parts from the current lawn mower including the battery.
 
 ---
 
 ## 2. Concept Design & Visual
 
-**AI:** *(AI-generated concept design image provided)*
+**AI:** *<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/deb8483c-7589-49e9-a3db-9e99e5423c6a" />
 
 Key design features:
 
@@ -64,6 +63,7 @@ Key design features:
 ---
 
 ## 3. Modular Body Breakdown for Bambu Lab A1
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/c4ca15ea-2b26-4fe9-9433-14d288728f3f" />
 
 **User:** Break it down to small, printable parts for the Bambu Lab A1 — no splicing, no welding. All parts should **snap or screw together**.
 
@@ -81,7 +81,7 @@ Every part capped at **≤ 240 mm** to stay within the A1 build volume with edge
 
 ## 4. Blueprint Sheet 1 — Structural Skeleton
 
-*(AI-generated blueprint image provided)*
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/b7627264-dcaf-4384-8c58-894acfab1c45" />
 
 **FreeCAD Import Steps:**
 1. Save the image to your project folder.
@@ -115,7 +115,7 @@ Every part capped at **≤ 240 mm** to stay within the A1 build volume with edge
 
 ## 5. Blueprint Sheet 2 — Aesthetic Shell & Interface
 
-*(AI-generated blueprint image provided)*
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/6c146fa7-7a29-4ed4-839a-37bbb7e34ebf" />
 
 **Material:** Standard PLA or Tough PLA (better surface finish vs PETG for aesthetic panels).
 
